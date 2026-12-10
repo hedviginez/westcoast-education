@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="sv">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Westcoast Education – IT-utbildningar i klassrum och på distans.">
 
   <title>Westcoast Education – Kurser</title>
 
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 
 <body>
@@ -18,7 +20,9 @@
 
       <a class="logo" href="index.html">
         <span class="logo__mark" aria-hidden="true">WE</span>
-        <span class="logo__text">Westcoast <strong>Education</strong></span>
+        <span class="logo__text">
+          Westcoast <strong>Education</strong>
+        </span>
       </a>
 
       <nav class="nav" aria-label="Huvudmeny">
@@ -31,19 +35,28 @@
           </li>
 
           <li>
-            <a class="nav__link" href="about.html">Om oss</a>
+            <a class="nav__link" href="#about-title">
+              Om oss
+            </a>
           </li>
 
           <li>
-            <a class="nav__link" href="login.html">Logga in</a>
+            <a class="nav__link" href="pages/login/login.html">
+              Logga in
+            </a>
           </li>
 
           <li>
-            <a class="nav__link nav__link--icon" href="admin/" aria-label="Administration">
+            <a class="nav__link nav__link--icon" href="pages/admin/admin.html" aria-label="Administration">
 
-              <svg class="nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <circle cx="12" cy="12" r="3"/>
-                <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1.5 1h.1a1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>
+              <svg class="nav__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+
+                <circle cx="12" cy="12" r="3" />
+
+                <path
+                  d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1.1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" />
+
               </svg>
 
             </a>
@@ -60,11 +73,14 @@
 
     <!-- Hero -->
     <section class="hero" aria-labelledby="page-title">
+
       <div class="container hero__inner">
 
         <div>
 
-          <p class="eyebrow">Din framtid börjar här</p>
+          <p class="eyebrow">
+            Din framtid börjar här
+          </p>
 
           <h1 class="hero__title" id="page-title">
             Lär dig idag. Skapa framtiden imorgon.
@@ -83,7 +99,7 @@
               Utforska våra kurser →
             </a>
 
-            <a class="button button--secondary" href="login.html">
+            <a class="button button--secondary" href="pages/login/login.html">
               Logga in och boka
             </a>
 
@@ -105,7 +121,7 @@
 
           <li class="hero__fact">
             <strong>Kort och intensivt</strong>
-            Utveckla din kompetens med kurser på två till fem dagar.
+            Utveckla din kompetens med våra utbildningar.
           </li>
 
         </ul>
@@ -132,179 +148,12 @@
 
         </div>
 
+        <!-- Dynamiska populära kurser -->
         <ul class="course-grid course-grid--featured" id="popular-courses">
-
-          <!-- JavaScript -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/javascript.svg"
-                   alt="JavaScript-programmering">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag tag--popular">Populär</li>
-                  <li class="tag">Klassrum</li>
-                  <li class="tag">Lärarledd distans</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=1">
-                    JavaScript grundkurs
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Lär dig grunderna inom JavaScript och skapa
-                  dynamiska och interaktiva webbapplikationer.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-101</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">5 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-01-18">18 januari 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">4 995 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=1">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
-
-          <!-- HTML och CSS -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/html-css.svg"
-                   alt="HTML och CSS webbutveckling">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag tag--popular">Populär</li>
-                  <li class="tag">Lärarledd distans</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=2">
-                    Modern HTML och CSS
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Lär dig skapa moderna, responsiva och
-                  användarvänliga webbsidor från grunden.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-102</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">3 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-01-25">25 januari 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">3 495 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=2">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
-
-          <!-- React -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/react.svg"
-                   alt="React och frontendutveckling">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag tag--popular">Populär</li>
-                  <li class="tag">Klassrum</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=3">
-                    React för nybörjare
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Upptäck React och lär dig bygga moderna
-                  användargränssnitt med återanvändbara komponenter.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-201</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">5 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-02-01">1 februari 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">5 995 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=3">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
         </ul>
 
       </div>
+
     </section>
 
 
@@ -327,509 +176,12 @@
 
         </div>
 
+        <!-- Dynamiska aktuella kurser -->
         <ul class="course-grid" id="course-list">
-
-          <!-- Node.js -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/node.svg"
-                   alt="Backendutveckling med Node.js">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag">Klassrum</li>
-                  <li class="tag">Lärarledd distans</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=4">
-                    Backend med Node.js
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Lär dig utveckla serversidan av webbapplikationer
-                  och skapa API:er med Node.js.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-202</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">4 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-02-08">8 februari 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">5 495 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=4">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
-
-          <!-- SQL -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/sql.svg"
-                   alt="Databaser och SQL">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag">Lärarledd distans</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=5">
-                    Databaser och SQL
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Lär dig strukturera, hantera och hämta
-                  information från relationella databaser med SQL.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-203</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">3 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-02-15">15 februari 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">3 995 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=5">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
-
-          <!-- UX-design -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/ux.svg"
-                   alt="UX-design och användarupplevelse">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag">Klassrum</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=6">
-                    UX-design i praktiken
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Upptäck hur du skapar intuitiva och tillgängliga
-                  digitala upplevelser med användaren i fokus.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-301</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">2 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-02-22">22 februari 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">2 995 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=6">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
-
-          <!-- Git och GitHub -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/git.svg"
-                   alt="Versionshantering med Git och GitHub">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag">Klassrum</li>
-                  <li class="tag">Lärarledd distans</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=7">
-                    Git och GitHub
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Lär dig versionshantering, samarbeta i utvecklingsteam
-                  och hantera dina projekt med Git och GitHub.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-302</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">2 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-03-01">1 mars 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">2 495 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=7">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
-
-          <!-- TypeScript -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/typescript.svg"
-                   alt="Programmering med TypeScript">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag">Lärarledd distans</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=8">
-                    TypeScript grundkurs
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Ta nästa steg efter JavaScript och lär dig
-                  skriva strukturerad och typsäker kod med TypeScript.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-204</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">3 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-03-08">8 mars 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">4 495 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=8">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
-
-          <!-- Cyber Security -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/cyber-security.svg"
-                   alt="Cybersäkerhet och digitalt skydd">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag">Klassrum</li>
-                  <li class="tag">Lärarledd distans</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=9">
-                    Cyber Security
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Förstå digitala säkerhetshot och lär dig
-                  skydda system, nätverk och känslig information.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-401</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">5 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-03-15">15 mars 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">6 495 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=9">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
-
-          <!-- Python -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/python.svg"
-                   alt="Programmering med Python">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag">Klassrum</li>
-                  <li class="tag">Lärarledd distans</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=10">
-                    Python grundkurs
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Upptäck ett av världens mest använda programmeringsspråk
-                  och lär dig skapa egna program med Python.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-205</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">5 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-04-05">5 april 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">5 495 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=10">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
-
-          <!-- Blockchain och Web3 -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/blockchain.svg"
-                   alt="Blockchain och decentraliserad teknik">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag">Lärarledd distans</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=11">
-                    Blockchain och Web3
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Utforska blockchain, smarta kontrakt och
-                  möjligheterna med decentraliserade applikationer.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-501</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">4 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-04-12">12 april 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">5 995 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=11">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
-
-          <!-- Mobilapputveckling -->
-          <li>
-            <article class="course-card">
-
-              <img class="course-card__image"
-                   src="images/mobile.svg"
-                   alt="Utveckling av mobilapplikationer">
-
-              <div class="course-card__body">
-
-                <ul class="tag-list">
-                  <li class="tag">Klassrum</li>
-                </ul>
-
-                <h3 class="course-card__title">
-                  <a class="course-card__link" href="course.html?id=12">
-                    Mobilapputveckling
-                  </a>
-                </h3>
-
-                <p class="course-card__description">
-                  Lär dig skapa moderna mobilapplikationer
-                  med fokus på funktionalitet, design och användarupplevelse.
-                </p>
-
-                <dl class="fact-list">
-
-                  <dt class="fact-list__term">Kursnummer</dt>
-                  <dd class="fact-list__value">WE-601</dd>
-
-                  <dt class="fact-list__term">Längd</dt>
-                  <dd class="fact-list__value">5 dagar</dd>
-
-                  <dt class="fact-list__term">Kursstart</dt>
-                  <dd class="fact-list__value">
-                    <time datetime="2027-04-19">19 april 2027</time>
-                  </dd>
-
-                </dl>
-
-                <div class="course-card__footer">
-
-                  <span class="course-card__price">6 495 kr</span>
-
-                  <a class="button button--secondary" href="course.html?id=12">
-                    Läs mer
-                  </a>
-
-                </div>
-
-              </div>
-            </article>
-          </li>
-
         </ul>
 
       </div>
+
     </section>
 
 
@@ -840,7 +192,9 @@
 
         <p class="eyebrow">Lär känna oss</p>
 
-        <h2 id="about-title">Kunskap som tar dig vidare.</h2>
+        <h2 id="about-title">
+          Kunskap som tar dig vidare.
+        </h2>
 
         <p>
           Med närmare 40 års erfarenhet av tekniska utbildningar
@@ -854,11 +208,8 @@
           som hjälper dig att ta nästa steg.
         </p>
 
-        <a class="button" href="about.html">
-          Läs mer om oss →
-        </a>
-
       </div>
+
     </section>
 
   </main>
@@ -873,7 +224,9 @@
 
         <div>
 
-          <p class="site-footer__title">Westcoast Education</p>
+          <p class="site-footer__title">
+            Westcoast Education
+          </p>
 
           <p>
             Lärarledda IT-utbildningar inom webb och mobila
@@ -891,10 +244,21 @@
 
           <ul class="site-footer__list">
 
-            <li><a href="index.html">Kurser</a></li>
-            <li><a href="about.html">Om oss</a></li>
-            <li><a href="login.html">Logga in</a></li>
-            <li><a href="admin/">Administration</a></li>
+            <li>
+              <a href="index.html">Kurser</a>
+            </li>
+
+            <li>
+              <a href="#about-title">Om oss</a>
+            </li>
+
+            <li>
+              <a href="pages/login/login.html">Logga in</a>
+            </li>
+
+            <li>
+              <a href="pages/admin/admin.html">Administration</a>
+            </li>
 
           </ul>
 
@@ -902,7 +266,9 @@
 
         <div>
 
-          <p class="site-footer__title">Utbildningsformer</p>
+          <p class="site-footer__title">
+            Utbildningsformer
+          </p>
 
           <ul class="site-footer__list">
 
@@ -924,5 +290,10 @@
 
   </footer>
 
+  <!-- JavaScript -->
+  <script src="data/courses.js" defer></script>
+  <script src="app.js" defer></script>
+
 </body>
+
 </html>
